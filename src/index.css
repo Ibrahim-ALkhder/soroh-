@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-primary: #1B2B6B;
+  --color-accent: #F5A623;
+  --color-accent-hover: #E0951D;
+  --color-secondary: #8C9BAB;
+  --color-surface: #F8F9FB;
+  --color-dark-surface: #111827;
+  --color-text-primary: #0F172A;
+  --color-text-light: #FFFFFF;
+  
+  --animate-shimmer: shimmer 2.5s infinite linear;
+  --animate-gold-line: goldLine 1.5s ease-out forwards;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes goldLine {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-surface);
+  color: var(--color-text-primary);
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: #1B2B6B;
+  border: 2px solid #111827;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F5A623;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(27, 43, 107, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Gold shimmer animation */
+.shimmer-bg {
+  background: linear-gradient(90deg, #F5A623 0%, #FFF0D0 50%, #F5A623 100%);
+  background-size: 200% auto;
+  animation: shimmer 3s infinite linear;
+}
+
+/* RTL flip utility for icons that are directional */
+.rtl-flip {
+  transform: scaleX(-1);
+}
+

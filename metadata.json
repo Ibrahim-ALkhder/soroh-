@@ -1,0 +1,6 @@
+{
+  "name": "صروح الضاحية للعقارات",
+  "description": "صروح الضاحية للخدمات العقارية - منصة عقارية فاخرة تقدم أفضل الفلل، الأراضي، والمشاريع السكنية والتجارية في المملكة العربية السعودية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
