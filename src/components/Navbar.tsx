@@ -147,12 +147,12 @@ export default function Navbar({ currentPage, onNavigate, onOpenQuickContact }: 
         id="main-header"
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled || mobileMenuOpen
-            ? 'bg-primary/95 backdrop-blur-md shadow-lg py-3 border-b border-accent/20'
-            : 'bg-transparent py-5'
+            ? 'bg-primary/95 backdrop-blur-md shadow-lg py-2 sm:py-3 border-b border-accent/20'
+            : 'bg-transparent py-3 sm:py-5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
+          <div className="flex items-center justify-between h-14 sm:h-16">
             
             {/* Logo / Company Identity */}
             <div 
@@ -160,11 +160,8 @@ export default function Navbar({ currentPage, onNavigate, onOpenQuickContact }: 
               className="flex items-center gap-3 cursor-pointer select-none"
               onClick={() => handleNavItemClick('home')}
             >
-              <div className="relative w-11 h-11 bg-accent rounded-xl flex items-center justify-center shadow-[0_4px_20px_rgba(245,166,35,0.3)] border border-white/20 overflow-hidden group">
-                <div className="absolute inset-0 bg-gradient-to-tr from-primary to-accent opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
-                <span className="text-white font-serif text-2xl font-black tracking-tighter drop-shadow-md">ص</span>
-                <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-primary rotate-45 transform"></div>
-                <div className="absolute -top-1 -left-1 w-3 h-3 bg-white rotate-45 transform"></div>
+              <div className="relative w-11 h-11 rounded-xl overflow-hidden shadow-[0_4px_20px_rgba(245,166,35,0.3)] border border-white/20">
+                <img src="/logo.jpg" alt="صروح الضاحية" className="w-full h-full object-cover" />
               </div>
               <div className="flex flex-col text-right">
                 <span className="text-white font-extrabold text-xl tracking-tight leading-none font-sans drop-shadow-sm">

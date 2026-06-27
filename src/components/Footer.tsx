@@ -18,8 +18,8 @@ export default function Footer({ onNavigate }: FooterProps) {
           {/* Column 1: Brand & About */}
           <div className="space-y-5">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center shadow-lg border border-white/10">
-                <span className="text-white font-serif text-xl font-bold">ص</span>
+              <div className="w-10 h-10 rounded-lg overflow-hidden shadow-lg border border-white/10">
+                <img src="/logo.jpg" alt="صروح الضاحية" className="w-full h-full object-cover" />
               </div>
               <span className="text-white font-extrabold text-lg font-sans">
                 صروح <span className="text-accent">الضاحية</span>

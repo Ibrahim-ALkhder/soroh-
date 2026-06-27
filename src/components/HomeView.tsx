@@ -53,7 +53,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
       {/* 1. HERO SECTION */}
       <section 
         id="hero" 
-        className="relative h-screen flex items-center justify-center bg-[#0d1533] overflow-hidden"
+        className="relative min-h-screen flex items-center justify-center bg-[#0d1533] overflow-x-hidden"
       >
         {/* Background Parallax Image */}
         <div className="absolute inset-0 z-0">
@@ -68,14 +68,14 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
         </div>
 
         {/* Hero Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-24 sm:pt-28">
           
           {/* Eyebrow tag */}
           <motion.div
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="inline-flex items-center gap-2 px-4 py-1.5 bg-accent/20 border border-accent/45 rounded-full text-accent text-xs sm:text-sm font-semibold mb-6 shadow-sm select-none"
+            className="inline-flex items-center gap-2 px-4 py-1.5 bg-accent/20 border border-accent/45 rounded-full text-accent text-xs sm:text-sm font-semibold mb-3 sm:mb-6 shadow-sm select-none"
           >
             <i className="fa-solid fa-wand-magic-sparkles text-accent animate-pulse text-xs sm:text-sm"></i>
             <span>شركة عقارية رائدة في المملكة العربية السعودية</span>
@@ -86,7 +86,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight sm:leading-tight lg:leading-none mb-6 font-sans"
+            className="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight sm:leading-tight lg:leading-none mb-3 sm:mb-6 font-sans"
           >
             نحول أحلامك العقارية إلى <span className="text-accent underline decoration-accent/30 decoration-wavy">واقع ملموس</span>
           </motion.h1>
@@ -96,7 +96,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-sm sm:text-lg lg:text-xl text-secondary max-w-3xl mx-auto leading-relaxed mb-10"
+            className="text-sm sm:text-lg lg:text-xl text-secondary max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-10"
           >
             خبرة تمتد لأكثر من ١٥ عاماً في بيع وشراء وتأجير وإدارة العقارات السكنية والتجارية والاستثمارية وفق أعلى معايير الاحترافية والموثوقية.
           </motion.p>
@@ -106,7 +106,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.45 }}
-            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16"
+            className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 sm:mb-16"
           >
             <button
               onClick={() => onNavigate('properties')}
@@ -127,7 +127,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.6 }}
-            className="max-w-4xl mx-auto p-5 glass-panel rounded-2xl shadow-[0_15px_35px_rgba(11,16,29,0.5)] border border-white/10"
+            className="max-w-4xl mx-auto p-3 sm:p-5 glass-panel rounded-2xl shadow-[0_15px_35px_rgba(11,16,29,0.5)] border border-white/10"
           >
             <form onSubmit={handleSearchSubmit} className="grid grid-cols-1 md:grid-cols-4 gap-4 items-end text-right">
               {/* Dropdown Type */}
@@ -380,7 +380,7 @@ export default function HomeView({ onNavigate, onSelectProperty, onSearch }: Hom
                 className="p-8 rounded-2xl bg-[#F8F9FB] border border-gray-100 hover:border-accent/30 hover:bg-white hover:shadow-[0_15px_30px_rgba(27,43,107,0.06)] transition-all duration-300 cursor-pointer group flex flex-col text-right"
               >
                 <div className="w-14 h-14 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-2xl mb-6 group-hover:bg-accent group-hover:text-primary transition-colors duration-300">
-                  <i className={`${service.icon} text-accent`}></i>
+                  <i className={`${service.icon} text-accent group-hover:text-primary`}></i>
                 </div>
                 <h3 className="text-gray-900 font-extrabold text-xl mb-3 group-hover:text-primary transition-colors">
                   {service.title}
