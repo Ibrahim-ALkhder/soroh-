@@ -148,7 +148,7 @@ export default function Navbar({ currentPage, onNavigate, onOpenQuickContact }: 
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled || mobileMenuOpen
             ? 'bg-primary/95 backdrop-blur-md shadow-lg py-2 sm:py-3 border-b border-accent/20'
-            : 'bg-transparent py-3 sm:py-5'
+            : 'bg-primary/85 backdrop-blur-sm py-3 sm:py-5'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
